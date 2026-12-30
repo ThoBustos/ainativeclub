@@ -8,7 +8,7 @@ function buildCsp(): string {
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: https:",
     "font-src 'self' data:",
-    "connect-src 'self' https://*.supabase.co wss://*.supabase.co",
+    "connect-src 'self' https://us.i.posthog.com https://*.supabase.co wss://*.supabase.co",
     "frame-ancestors 'none'",
   ].join("; ");
 }
@@ -21,7 +21,11 @@ export async function proxy(request: NextRequest) {
   let response: NextResponse;
 
   // On app subdomain, rewrite "/" to "/portal" internally
-  if (isApp && pathname === "/") {
+  if (!isApp && pathname === "/") {
+    const url = request.nextUrl.clone();
+    url.pathname = "/founder-sessions.html";
+    response = NextResponse.rewrite(url);
+  } else if (isApp && pathname === "/") {
     const rewriteUrl = request.nextUrl.clone();
     rewriteUrl.pathname = "/portal";
 
