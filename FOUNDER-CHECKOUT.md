@@ -1,4 +1,17 @@
-# Founder checkout activation
+# Native Calendly checkout
+
+Production links directly to two paid Calendly events with Stripe required at booking. Leave ANC_CHECKOUT off. The custom checkout below is dormant and is not involved in these payments.
+
+- [Founder Call](https://calendly.com/thomas-ainativeclub/founder-call) costs US$200 for one hour.
+- [Founder Sprint](https://calendly.com/thomas-ainativeclub/founder-sprint) costs US$500 for three hours across three calls within 90 days. Schedule the remaining two calls by email without charging again.
+- Each event uses its own Monday–Friday 9 am–noon US Eastern schedule and Google Meet. To stop new payments, disable these events in Calendly. The older closed test events must stay closed.
+- PostHog calendly_clicked and offer_selected record consented clicks only. Reconcile confirmed bookings in Calendly with Stripe payments and refunds. Count each Sprint once.
+
+## Archived custom checkout instructions
+
+These notes apply only if deliberately switching back to the Stripe-first release at commit 9d64194. They do not apply to the current public site.
+
+### Founder checkout activation
 
 The public site uses email until the switch is on and database access works. Leave ads paused through verification. Use Vercel project **ainativeclub**, Production only. Never share values in chat or commit them.
 
