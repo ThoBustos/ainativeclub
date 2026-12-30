@@ -18,6 +18,11 @@ export async function proxy(request: NextRequest) {
   const isApp = isAppSubdomain(host);
   const pathname = request.nextUrl.pathname;
 
+  if (!isApp && pathname === "/founder-sessions.html") {
+    const canonical = request.nextUrl.clone();
+    canonical.pathname = "/";
+    return NextResponse.redirect(canonical, 308);
+  }
   let response: NextResponse;
 
   // On app subdomain, rewrite "/" to "/portal" internally

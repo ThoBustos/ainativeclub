@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 176" fill="#0a20bc">
+<title>AI Native Club</title>
+<defs>
+ <pattern id="grain" patternUnits="userSpaceOnUse" width="13" height="12" patternTransform="rotate(24)">
+ <path fill="white" d="M0 0h13v12H0z"/>
+ <g fill="black"><circle cx="2" cy="2" r="1.05"/><circle cx="6" cy="2.3" r=".75"/><circle cx="10" cy="1.7" r="1.1"/><circle cx="4" cy="5.6" r="1.2"/><circle cx="9" cy="6" r=".7"/><circle cx="12" cy="6.2" r=".85"/><circle cx="1" cy="10" r=".8"/><circle cx="6" cy="9.7" r=".9"/><circle cx="10" cy="10.2" r="1.25"/></g>
+ </pattern>
+ <mask id="screen"><path fill="url(#grain)" d="M0 0h420v176H0z"/></mask>
+</defs>
+<path fill-rule="evenodd" d="M0 171 103 3H141V171H105V141H63L45 171ZM78 113H105V63Z"/>
+<path d="M276 72C287 0 365 -23 416 23L387 59C348 23 297 75 331 108Q342 120 360 119Q307 135 276 72Z"/>
+<path mask="url(#screen)" fill="#ef0024" d="M148 171V50C148 1 204 -15 237 28L280 91C314 141 363 139 395 102L420 133C387 184 285 198 236 124L198 69V171Z"/>
+</svg>

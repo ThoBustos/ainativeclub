@@ -1,24 +1,9 @@
 # AI Native Club
 
-> The club for AI-native builders. Advisory + community for technical co-founders building AI-native companies.
+> Thomas Bustos offers private founder advisory sessions on resource allocation, operations, predictable revenue and predictable value creation.
 
-AI Native Club is an advisory and community for technical co-founders building AI-native companies in the $50K–$2M ARR range. Members get roadmap support, product strategy, hiring guidance, and deal support — all leveraging AI. Founded by Thomas Bustos.
-
-## Key Pages
-
-- [Home](https://ainativeclub.com): Overview, value proposition, and apply CTA
-- [Apply](https://ainativeclub.com/apply): Application to join the club
-
-## About
-
-- Founder: Thomas Bustos — https://thomasbustos.com
-- Focus: AI-native startups, technical co-founders, $50K–$2M ARR
-- What members get: Better decisions, faster growth, a tight network of 30 founders
-
-## Links
-
-- Website: https://ainativeclub.com
-- Founder: https://thomasbustos.com
-- X / Twitter: https://x.com/ThoBustos
-- LinkedIn: https://www.linkedin.com/in/thomasbustos/
-- YouTube: https://www.youtube.com/@lets-talk-ai
+- [Founder sessions](https://www.ainativeclub.com/#sessions) — Founder Call is one 60-minute session for USD 200. Founder Sprint is three 60-minute sessions for USD 500.
+- [Thomas Bustos](https://www.ainativeclub.com/#about) — Background in product, engineering and go-to-market.
+- [Business constraints](https://www.ainativeclub.com/#work) — Four areas to review.
+- [Books](https://www.ainativeclub.com/#library) — Reading on hiring, go-to-market, products, services and leadership.
+- Contact and booking requests go to human@ainativeclub.com.
