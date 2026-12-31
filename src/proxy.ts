@@ -18,17 +18,22 @@ export async function proxy(request: NextRequest) {
   const isApp = isAppSubdomain(host);
   const pathname = request.nextUrl.pathname;
 
-  if (!isApp && pathname === "/founder-sessions.html") {
+  if (!isApp && (pathname === "/founder-sessions.html" || pathname === "/cohort/index.html")) {
+    if (process.env.NODE_ENV === "development") {
+      return NextResponse.next({ headers: { "Content-Security-Policy": buildCsp() } });
+    }
     const canonical = request.nextUrl.clone();
-    canonical.pathname = "/";
+    canonical.pathname = pathname === "/founder-sessions.html" ? "/" : "/cohort";
     return NextResponse.redirect(canonical, 308);
   }
   let response: NextResponse;
 
   // On app subdomain, rewrite "/" to "/portal" internally
-  if (!isApp && pathname === "/") {
+  if (!isApp && /^\/(assets|cohort)\/[\w.-]+\.(css|js|woff2|mp4)$/.test(pathname)) {
+    response = NextResponse.next();
+  } else if (!isApp && (pathname === "/" || pathname === "/cohort")) {
     const url = request.nextUrl.clone();
-    url.pathname = "/founder-sessions.html";
+    url.pathname = pathname === "/" ? "/founder-sessions.html" : "/cohort/index.html";
     response = NextResponse.rewrite(url);
   } else if (isApp && pathname === "/") {
     const rewriteUrl = request.nextUrl.clone();

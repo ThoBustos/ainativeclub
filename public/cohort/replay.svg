@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<defs><pattern id="dots" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(25)"><circle cx="1.5" cy="1.5" r=".68" fill="white"/></pattern></defs>
+<g transform="rotate(-7 110 85)"><rect x="43" y="27" width="144" height="103" rx="5" fill="#1225bc" transform="rotate(11 115 78)"/>
+<rect x="31" y="30" width="149" height="102" rx="6" fill="#1b30cf" stroke="white" stroke-width="3"/>
+<rect x="31" y="30" width="149" height="102" fill="url(#dots)"/>
+<circle cx="106" cy="80" r="35" fill="#ed0024" stroke="white" stroke-width="3"/>
+<path d="M97 62v36l28-18Z" fill="white"/></g></svg>
