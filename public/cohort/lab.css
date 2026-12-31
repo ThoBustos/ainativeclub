@@ -1311,7 +1311,7 @@ main h2,#projects h2,#who h2,.prep h2,.overview h2,#mentor h2,#apply h2,#faq h2{
 .overview p,#mentor p,.prep dd{line-height:1.48;text-wrap:pretty}
 #mentor figure{width:min(68%,285px)}
 #mentor>div{text-align:center}
-#mentor p:not(:first-of-type){text-align:left}
+#mentor p:not(:first-of-type){text-wrap:balance;margin-inline:auto}
 #mentor .numbers{justify-content:center;gap:12px}
 .model{width:min(88%,340px)}
 .lessons ul{padding-right:1em}
